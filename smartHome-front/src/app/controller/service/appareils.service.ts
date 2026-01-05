@@ -1,3 +1,8 @@
+/**
+ * @file appareils.service.ts
+ * @description Angular service for device management API calls
+ * @author CHAKRA Hossam
+ */
 import {Injectable} from '@angular/core';
 import {HttpClient} from "@angular/common/http";
 import {Observable} from "rxjs";
@@ -5,6 +10,10 @@ import {Appareil} from "../model/Appareil";
 import {Categorie} from "../model/Categorie";
 import {environment} from "../../../environments/environment";
 
+/**
+ * Service handling HTTP operations for smart home devices
+ * Provides CRUD operations and state management
+ */
 @Injectable({
   providedIn: 'root'
 })

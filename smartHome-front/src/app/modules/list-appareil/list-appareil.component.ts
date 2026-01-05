@@ -1,3 +1,8 @@
+/**
+ * @file list-appareil.component.ts
+ * @description Component for displaying and managing smart home devices
+ * @author CHAKRA Hossam
+ */
 import {Component, OnInit} from '@angular/core';
 import {AppareilsService} from '../../controller/service/appareils.service';
 import {Appareil} from "../../controller/model/Appareil";
@@ -5,6 +10,10 @@ import {Categorie} from "../../controller/model/Categorie";
 import {MessageService} from 'primeng/api';
 import {compareWithIds} from "../../controller/utils/global-method";
 
+/**
+ * ListAppareilComponent - Main device list view
+ * Handles CRUD operations for smart home devices
+ */
 @Component({
   selector: 'app-list-appareil',
   templateUrl: './list-appareil.component.html',
